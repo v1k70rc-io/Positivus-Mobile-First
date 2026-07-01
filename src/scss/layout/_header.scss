@@ -1,0 +1,66 @@
+@use "../abstracts/" as a;
+
+.site-header {
+  padding-block: a.rem(30px);
+  background-color: a.color("white");
+
+  position: sticky;
+  top: 0;
+  z-index: 20;
+
+  &__inner {
+    @include a.flex(space-between, center);
+    position: relative;
+  }
+
+  &__menu-button {
+    background-color: transparent;
+    border: 0;
+    padding: 0;
+  }
+
+  &__nav {
+    position: absolute;
+    top: calc(100% + a.rem(16px));
+    left: 0;
+    right: 0;
+    z-index: 10;
+
+    padding: a.rem(24px);
+    background-color: a.color("white");
+    border: a.rem(1px) solid a.color("dark");
+    border-radius: a.rem(14px);
+    color: a.color("dark");
+  }
+
+  &__nav-list {
+    display: grid;
+    gap: a.rem(16px);
+  }
+
+  @include a.respond("lg") {
+    &__menu-button {
+      display: none;
+    }
+
+    &__nav {
+      display: block;
+      position: static;
+      z-index: auto;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background-color: transparent;
+    }
+
+    &__nav-list {
+      display: flex;
+      align-items: center;
+      gap: a.rem(40px);
+    }
+
+    &__nav-link {
+      font-size: a.rem(20px);
+    }
+  }
+}

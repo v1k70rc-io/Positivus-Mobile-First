@@ -1,0 +1,19 @@
+@use "./functions" as fun;
+
+// Typography
+$font-primary: "Space Grotesk", sans-serif;
+
+// Container
+$container-max-width: fun.rem(1240px);
+
+//radius
+$radius-sm: fun.rem(7px);
+$radius-md: fun.rem(14px);
+$radius-lg: fun.rem(45px);
+
+// Spacing
+$space-xs: fun.rem(8px);
+$space-sm: fun.rem(16px);
+$space-md: fun.rem(24px);
+$space-lg: fun.rem(40px);
+$space-xl: fun.rem(60px);

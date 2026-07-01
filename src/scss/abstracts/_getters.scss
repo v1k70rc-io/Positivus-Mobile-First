@@ -1,0 +1,14 @@
+@use "../abstracts/maps" as m;
+@use "sass:map";
+
+@function color($key) {
+  @return map.get(m.$colors, $key);
+}
+
+@function breakpoint($key) {
+  @return map.get(m.$breakpoints, $key);
+}
+
+@function font-size($element, $scale: "base") {
+  @return map.get(m.$font-sizes, $element, $scale);
+}

@@ -1,0 +1,58 @@
+@use "../abstracts/" as a;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: a.rem(20px) a.rem(35px);
+  font-size: a.rem(20px);
+
+  border-radius: a.rem(14px);
+  border: a.rem(1px) solid transparent;
+
+  line-height: 1;
+
+  transition:
+    background-color 200ms ease,
+    color 200ms ease,
+    border-color 200ms ease;
+
+  &:focus-visible {
+    outline: a.rem(3px) solid a.color("dark");
+    outline-offset: a.rem(4px);
+  }
+
+  &--outline {
+    border-color: a.color("dark");
+    color: a.color("dark");
+    background-color: transparent;
+
+    &:hover {
+      background-color: a.color("dark");
+      color: a.color("white");
+      border-color: a.color("dark");
+    }
+  }
+
+  &--dark {
+    border-color: a.color("dark");
+    background-color: a.color("dark");
+    color: a.color("white");
+
+    &:focus-visible {
+      outline-color: a.color("primary");
+    }
+
+    &:hover {
+      background-color: a.color("white");
+      color: a.color("dark");
+    }
+  }
+
+  &--primary {
+    background-color: a.color("primary");
+    border-color: a.color("primary");
+    color: a.color("dark");
+  }
+}

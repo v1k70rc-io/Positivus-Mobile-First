@@ -1,0 +1,6 @@
+@use "../abstracts" as a;
+
+.container {
+  width: min(100% - 2rem, a.$container-max-width);
+  margin-inline: auto;
+}

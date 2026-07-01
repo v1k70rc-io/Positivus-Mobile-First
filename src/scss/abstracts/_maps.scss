@@ -1,0 +1,37 @@
+@use "./functions" as fun;
+
+$colors: (
+  "primary": #b9ff66,
+  "dark": #191a23,
+  "light": #f3f3f3,
+  "white": #ffffff,
+);
+
+$breakpoints: (
+  "md": 48em,
+  "lg": 64em,
+  "xl": 90em,
+);
+
+$font-sizes: (
+  "h1": (
+    "base": fun.rem(43px),
+    "lg": fun.rem(60px),
+  ),
+  "h2": (
+    "base": fun.rem(36px),
+    "lg": fun.rem(40px),
+  ),
+  "h3": (
+    "base": fun.rem(26px),
+    "lg": fun.rem(30px),
+  ),
+  "h4": (
+    "base": fun.rem(18px),
+    "lg": fun.rem(20px),
+  ),
+  "p": (
+    "base": fun.rem(16px),
+    "lg": fun.rem(18px),
+  ),
+);

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Positivus</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="module" src="./src/js/main.js"></script>
+
+    <link rel="stylesheet" href="./dist/css/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="/" class="site-header__logo">
+          <img src="./assets/nav/Positivus Logo.svg" alt="Positivus" />
+        </a>
+
+        <button
+          class="site-header__menu-button"
+          data-js="menu-button"
+          aria-expanded="false"
+          aria-controls="site-navigation"
+          aria-label="Open menu"
+          type="button"
+        >
+          <img
+            data-js="menu-icon"
+            src="./assets/nav/Burger menu icon.svg"
+            alt=""
+          />
+        </button>
+
+        <nav
+          class="site-header__nav"
+          data-js="site-navigation"
+          id="site-navigation"
+          aria-label="Primary navigation"
+          hidden
+        >
+          <ul class="site-header__nav-list">
+            <li><a class="site-header__nav-link" href="#about">About us</a></li>
+            <li>
+              <a class="site-header__nav-link" href="#services">Services</a>
+            </li>
+            <li>
+              <a class="site-header__nav-link" href="#cases">Use Cases</a>
+            </li>
+            <li>
+              <a class="site-header__nav-link" href="#pricing">Pricing</a>
+            </li>
+            <li><a class="site-header__nav-link" href="#blog">Blog</a></li>
+            <li>
+              <a class="btn btn--outline site-header__nav-link" href="#quote"
+                >Request a quote</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container">
+          <div class="hero__inner">
+            <h1 id="hero-title" class="hero__title">
+              Navigating the digital landscape for success
+            </h1>
+
+            <div class="hero__media">
+              <img src="./assets/hero/Illustration.svg" alt="" />
+            </div>
+
+            <div class="hero__content">
+              <p class="hero__text">
+                Our digital marketing agency helps businesses grow and succeed
+                online through a range of services including SEO, PPC, social
+                media marketing, and content creation.
+              </p>
+
+              <a class="btn btn--dark hero__link" href="#quote"
+                >Book a consultation</a
+              >
+            </div>
+          </div>
+
+          <div class="hero__logos">
+            <ul class="hero__logos-list">
+              <li class="hero__logos-item">
+                <img src="./assets/hero/amazon.svg" alt="" />
+              </li>
+              <li class="hero__logos-item">
+                <img src="./assets/hero/Dribbble.svg" alt="" />
+              </li>
+              <li class="hero__logos-item">
+                <img src="./assets/hero/hubspot.svg" alt="" />
+              </li>
+              <li class="hero__logos-item">
+                <img src="./assets/hero/notion.svg" alt="" />
+              </li>
+              <li class="hero__logos-item">
+                <img src="./assets/hero/netflix.svg" alt="" />
+              </li>
+              <li class="hero__logos-item">
+                <img src="./assets/hero/zoom.svg" alt="" />
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer></footer>
+  </body>
+</html>

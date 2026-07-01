@@ -1,0 +1,31 @@
+@use "../abstracts" as a;
+
+@each $element, $_ in a.$font-sizes {
+  #{$element} {
+    font-size: a.font-size($element);
+
+    @include a.respond("lg") {
+      font-size: a.font-size($element, "lg");
+    }
+  }
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+p {
+  line-height: 1.5;
+}
+
+strong {
+  font-weight: 700;
+}
+
+small {
+  font-size: 0.875em;
+}

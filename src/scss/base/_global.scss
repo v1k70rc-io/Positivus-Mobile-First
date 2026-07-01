@@ -1,0 +1,7 @@
+@use "../abstracts" as a;
+
+body {
+  font-family: a.$font-primary;
+  color: a.color("dark");
+  background-color: a.color("white");
+}
