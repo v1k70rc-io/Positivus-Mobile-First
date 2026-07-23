@@ -1,0 +1,18 @@
+@use "../abstracts/" as a;
+
+.services {
+  padding-block: a.rem(60px);
+
+  &__list {
+    display: grid;
+    gap: a.rem(30px);
+
+    @include a.respond("md") {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include a.respond("lg") {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+}

@@ -1,0 +1,107 @@
+@use "../abstracts/" as a;
+
+.process {
+  padding-block: a.rem(80px);
+
+  &__steps {
+    display: flex;
+    flex-direction: column;
+    gap: a.rem(30px);
+  }
+
+  &__step {
+    padding: a.rem(30px);
+    background-color: a.color("light");
+    border-radius: a.rem(45px);
+    border: a.rem(1px) solid a.color("dark");
+    box-shadow: 0 a.rem(5px) 0 a.color("dark");
+
+    transition:
+      background-color 200ms ease,
+      padding 200ms ease;
+  }
+
+  &__trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: a.rem(20px);
+
+    width: 100%;
+    padding: 0;
+
+    background-color: transparent;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: a.rem(30px);
+    min-width: 0;
+
+    &-title {
+      font-size: a.rem(18px);
+
+      @include a.respond("lg") {
+        font-size: a.rem(30px);
+      }
+    }
+
+    &-number {
+      font-size: a.rem(30px);
+
+      @include a.respond("lg") {
+        font-size: a.rem(60px);
+      }
+    }
+  }
+
+  &__content {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+
+    transition:
+      max-height 300ms ease,
+      opacity 200ms ease;
+  }
+
+  &__icon {
+    &-minus {
+      display: none;
+    }
+
+    &-plus {
+      display: block;
+    }
+  }
+}
+
+.is-open {
+  background-color: a.color("primary");
+  padding: a.rem(40px) a.rem(60px);
+
+  .process__trigger {
+    border-bottom: a.rem(1px) solid a.color("dark");
+    padding-bottom: a.rem(30px);
+  }
+
+  .process__content {
+    padding-top: a.rem(40px);
+    max-height: a.rem(300px);
+    opacity: 1;
+  }
+
+  .process__icon {
+    &-plus {
+      display: none;
+    }
+
+    &-minus {
+      display: block;
+    }
+  }
+}

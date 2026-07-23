@@ -53,8 +53,14 @@
             <li>
               <a class="site-header__nav-link" href="#cases">Use Cases</a>
             </li>
-            <li>
+            <li class="site-header__nav-item--dropdown">
               <a class="site-header__nav-link" href="#pricing">Pricing</a>
+
+              <ul class="site-header__dropdown">
+                <li><a href="#">Basic</a></li>
+                <li><a href="#">Pro</a></li>
+                <li><a href="#">Enterprise</a></li>
+              </ul>
             </li>
             <li><a class="site-header__nav-link" href="#blog">Blog</a></li>
             <li>
@@ -76,7 +82,13 @@
             </h1>
 
             <div class="hero__media">
-              <img src="./assets/hero/Illustration.svg" alt="" />
+              <img
+                class="hero__image"
+                src="./assets/hero/Illustration.svg"
+                alt=""
+                width="600"
+                height="500"
+              />
             </div>
 
             <div class="hero__content">
@@ -91,33 +103,1225 @@
               >
             </div>
           </div>
+        </div>
 
-          <div class="hero__logos">
+        <div class="hero__logos">
+          <div class="container">
             <ul class="hero__logos-list">
               <li class="hero__logos-item">
-                <img src="./assets/hero/amazon.svg" alt="" />
+                <img
+                  src="./assets/hero/amazon.svg"
+                  alt="Amazon"
+                  width="125"
+                  height="45"
+                />
               </li>
               <li class="hero__logos-item">
-                <img src="./assets/hero/Dribbble.svg" alt="" />
+                <img
+                  src="./assets/hero/Dribbble.svg"
+                  alt="Dribbble"
+                  width="125"
+                  height="45"
+                />
               </li>
               <li class="hero__logos-item">
-                <img src="./assets/hero/hubspot.svg" alt="" />
+                <img
+                  src="./assets/hero/hubspot.svg"
+                  alt="Hubspot"
+                  width="125"
+                  height="45"
+                />
               </li>
               <li class="hero__logos-item">
-                <img src="./assets/hero/notion.svg" alt="" />
+                <img
+                  src="./assets/hero/notion.svg"
+                  alt="Notion"
+                  width="125"
+                  height="45"
+                />
               </li>
               <li class="hero__logos-item">
-                <img src="./assets/hero/netflix.svg" alt="" />
+                <img
+                  src="./assets/hero/netflix.svg"
+                  alt="Netflix"
+                  width="125"
+                  height="45"
+                />
               </li>
               <li class="hero__logos-item">
-                <img src="./assets/hero/zoom.svg" alt="" />
+                <img
+                  src="./assets/hero/zoom.svg"
+                  alt="Zoom"
+                  width="125"
+                  height="45"
+                />
               </li>
             </ul>
           </div>
         </div>
       </section>
+
+      <section class="services" aria-labelledby="services-title">
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="services-title" class="section-heading__title">Services</h2>
+            <p class="section-heading__text">
+              At our digital marketing agency, we offer a range of services to
+              help businesses grow and succeed online. These services include:
+            </p>
+          </div>
+
+          <ul class="services__list">
+            <li class="services__item">
+              <article class="service-card service-card--light">
+                <h3 class="service-card__title">
+                  <span>Search engine</span>
+                  <span>optimization</span>
+                </h3>
+
+                <a class="service-card__link" href="#">
+                  <img
+                    class="service-card__link-icon"
+                    src="./assets/services/icons/Icon.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <span>Learn more</span>
+                  <span class="visually-hidden">
+                    about Search engine optimization</span
+                  >
+                </a>
+
+                <img
+                  class="service-card__image"
+                  src="./assets/services/tokyo-magnifier-web-search-with-elements 2 (1).svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </article>
+            </li>
+
+            <li class="services__item">
+              <article class="service-card service-card--primary">
+                <h3 class="service-card__title">
+                  <span>Pay-per-click</span>
+                  <span>advertising</span>
+                </h3>
+
+                <a class="service-card__link" href="#">
+                  <img
+                    class="service-card__link-icon"
+                    src="./assets/services/icons/Icon.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <span>Learn more</span>
+                  <span class="visually-hidden">
+                    about Pay-per-click advertising</span
+                  >
+                </a>
+
+                <img
+                  class="service-card__image"
+                  src="./assets/services/tokyo-selecting-a-value-in-the-browser-window 2 (1).svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </article>
+            </li>
+
+            <li class="services__item">
+              <article class="service-card service-card--dark">
+                <h3 class="service-card__title">
+                  <span>Social Media</span>
+                  <span>Marketing</span>
+                </h3>
+
+                <a class="service-card__link" href="#">
+                  <img
+                    class="service-card__link-icon"
+                    src="./assets/services/icons/icon-white.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <span>Learn more</span>
+                  <span class="visually-hidden">
+                    about Social Media Marketing</span
+                  >
+                </a>
+
+                <img
+                  class="service-card__image"
+                  src="./assets/services/tokyo-browser-window-with-emoticon-likes-and-stars-around 3 (1).svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </article>
+            </li>
+
+            <li class="services__item">
+              <article class="service-card service-card--light">
+                <h3 class="service-card__title">
+                  <span>Email</span>
+                  <span>Marketing</span>
+                </h3>
+
+                <a class="service-card__link" href="#">
+                  <img
+                    class="service-card__link-icon"
+                    src="./assets/services/icons/Icon.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <span>Learn more</span>
+                  <span class="visually-hidden"> about Email Marketing</span>
+                </a>
+
+                <img
+                  class="service-card__image"
+                  src="./assets/services/tokyo-sending-messages-from-one-place-to-another 2 (1).svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </article>
+            </li>
+
+            <li class="services__item">
+              <article class="service-card service-card--primary">
+                <h3 class="service-card__title">
+                  <span>Content</span>
+                  <span>Creation</span>
+                </h3>
+
+                <a class="service-card__link" href="#">
+                  <img
+                    class="service-card__link-icon"
+                    src="./assets/services/icons/Icon.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <span>Learn more</span>
+                  <span class="visually-hidden"> about Content Creation</span>
+                </a>
+
+                <img
+                  class="service-card__image"
+                  src="./assets/services/tokyo-many-browser-windows-with-different-information 2 (1).svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </article>
+            </li>
+
+            <li class="services__item">
+              <article class="service-card service-card--dark">
+                <h3 class="service-card__title">
+                  <span>Analytics and</span>
+                  <span>Tracking</span>
+                </h3>
+
+                <a class="service-card__link" href="#">
+                  <img
+                    class="service-card__link-icon"
+                    src="./assets/services/icons/icon-white.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <span>Learn more</span>
+                  <span class="visually-hidden">
+                    about Analytics and Tracking</span
+                  >
+                </a>
+
+                <img
+                  class="service-card__image"
+                  src="./assets/services/tokyo-volumetric-analytics-of-different-types-in-web-browsers 2 (1).svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cta" aria-labelledby="cta-title">
+        <div class="container">
+          <div class="cta__inner">
+            <div class="cta__content">
+              <h2 id="cta-title" class="cta__title">
+                Let’s make things happen
+              </h2>
+
+              <p class="cta__text">
+                Contact us today to learn more about how our digital marketing
+                services can help your business grow and succeed online.
+              </p>
+
+              <a class="btn btn--dark cta__link" href="#proposal"
+                >Get your free proposal</a
+              >
+            </div>
+
+            <div class="cta__media">
+              <img class="cta__image" src="./assets/cta/cta.svg" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="studies" aria-labelledby="studies-title">
+        <div class="container">
+          <div class="section-heading">
+            <h2 class="section-heading__title" id="studies-title">
+              Case Studies
+            </h2>
+            <p class="section-heading__text">
+              Explore Real-Life Examples of Our Proven Digital Marketing Success
+              through Our Case Studies
+            </p>
+          </div>
+
+          <div class="studies__container">
+            <article class="studies__card">
+              <p class="studies__card-content">
+                For a local restaurant, we implemented a targeted PPC campaign
+                that resulted in a 50% increase in website traffic and a 25%
+                increase in sales.
+              </p>
+
+              <a href="#studies" class="studies__card-link">
+                <span>Learn more</span>
+                <img src="./assets/studies/Icon.svg" alt="" />
+              </a>
+            </article>
+
+            <article class="studies__card">
+              <p class="studies__card-content">
+                For a B2B software company, we developed an SEO strategy that
+                resulted in a first page ranking for key keywords and a 200%
+                increase in organic traffic.
+              </p>
+
+              <a href="#studies" class="studies__card-link">
+                <span>Learn more</span>
+                <img src="./assets/studies/Icon.svg" alt="" />
+              </a>
+            </article>
+
+            <article class="studies__card">
+              <p class="studies__card-content">
+                For a national retail chain, we created a social media marketing
+                campaign that increased followers by 25% and generated a 20%
+                increase in online sales.
+              </p>
+
+              <a href="#studies" class="studies__card-link">
+                <span>Learn more</span>
+                <img src="./assets/studies/Icon.svg" alt="" />
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="process" aria-labelledby="process-title">
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="process-title" class="section-heading__title">
+              Our Working Process
+            </h2>
+
+            <p class="section-heading__text">
+              Step-by-Step Guide to Achieving Your Business Goals
+            </p>
+          </div>
+
+          <ol class="process__steps">
+            <li class="process__step is-open" data-js="process-step">
+              <button
+                class="process__trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="process-panel-1"
+                id="process-trigger-1"
+                data-js="process-button"
+                aria-label="Open"
+              >
+                <span class="process__header">
+                  <span class="process__header-number">01</span>
+                  <span class="process__header-title">Consultation</span>
+                </span>
+
+                <span class="process__icon">
+                  <img
+                    class="process__icon-plus"
+                    src="./assets/process/plus_icon.svg"
+                    alt=""
+                  />
+
+                  <img
+                    class="process__icon-minus"
+                    src="./assets/process/minus_icon.svg"
+                    alt=""
+                  />
+                </span>
+              </button>
+
+              <div
+                class="process__content"
+                id="process-panel-1"
+                aria-labelledby="process-trigger-1"
+                aria-hidden="true"
+              >
+                <div class="process__content-inner">
+                  <p>
+                    During the initial consultation, we will discuss your
+                    business goals and objectives, target audience, and current
+                    marketing efforts. This will allow us to understand your
+                    needs and tailor our services to best fit your requirements.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="process__step" data-js="process-step">
+              <button
+                class="process__trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="process-panel-2"
+                id="process-trigger-2"
+                data-js="process-button"
+                aria-label="Open"
+              >
+                <span class="process__header">
+                  <span class="process__header-number">02</span>
+                  <span class="process__header-title"
+                    >Research and Strategy Development</span
+                  >
+                </span>
+
+                <span
+                  ><img
+                    class="process__icon"
+                    src="./assets/process/plus_icon.svg"
+                    alt=""
+                /></span>
+              </button>
+
+              <div
+                class="process__content"
+                id="process-panel-2"
+                aria-labelledby="process-trigger-2"
+                aria-hidden="true"
+              >
+                <div class="process__content-inner">
+                  <p>
+                    During the initial consultation, we will discuss your
+                    business goals and objectives, target audience, and current
+                    marketing efforts. This will allow us to understand your
+                    needs and tailor our services to best fit your requirements.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="process__step" data-js="process-step">
+              <button
+                class="process__trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="process-panel-3"
+                id="process-trigger-3"
+                data-js="process-button"
+                aria-label="Open"
+              >
+                <span class="process__header">
+                  <span class="process__header-number">03</span>
+                  <span class="process__header-title">Implementation</span>
+                </span>
+
+                <span
+                  ><img
+                    class="process__icon"
+                    src="./assets/process/plus_icon.svg"
+                    alt=""
+                /></span>
+              </button>
+
+              <div
+                class="process__content"
+                id="process-panel-3"
+                aria-labelledby="process-trigger-3"
+                aria-hidden="true"
+              >
+                <div class="process__content-inner">
+                  <p>
+                    During the initial consultation, we will discuss your
+                    business goals and objectives, target audience, and current
+                    marketing efforts. This will allow us to understand your
+                    needs and tailor our services to best fit your requirements.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="process__step" data-js="process-step">
+              <button
+                class="process__trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="process-panel-4"
+                id="process-trigger-4"
+                data-js="process-button"
+                aria-label="Open"
+              >
+                <span class="process__header">
+                  <span class="process__header-number">04</span>
+                  <span class="process__header-title"
+                    >Monitoring and Optimization</span
+                  >
+                </span>
+
+                <span
+                  ><img
+                    class="process__icon"
+                    src="./assets/process/plus_icon.svg"
+                    alt=""
+                /></span>
+              </button>
+
+              <div
+                class="process__content"
+                id="process-panel-4"
+                aria-labelledby="process-trigger-4"
+                aria-hidden="true"
+              >
+                <div class="process__content-inner">
+                  <p>
+                    During the initial consultation, we will discuss your
+                    business goals and objectives, target audience, and current
+                    marketing efforts. This will allow us to understand your
+                    needs and tailor our services to best fit your requirements.
+                  </p>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="team" aria-labelledby="team-title">
+        <div class="container">
+          <div class="section-heading">
+            <h2 class="section-heading__title" id="team-title">Team</h2>
+            <p class="section-heading__text">
+              Meet the skilled and experienced team behind our successful
+              digital marketing strategies
+            </p>
+          </div>
+
+          <ul class="team__list">
+            <li class="team__item">
+              <article class="card team__card">
+                <div class="team__card-header">
+                  <img src="./assets/team/Picture1.svg" alt="" />
+
+                  <div class="team__card-header-info">
+                    <h4>John Smith</h4>
+                    <p>CEO and Founder</p>
+                  </div>
+
+                  <a
+                    href="#linkedin"
+                    aria-label="LinkedIn profile of John Smith"
+                    class="team__card-header-icon"
+                  >
+                    <img src="./assets/team/Social icon.svg" alt="" />
+                  </a>
+                </div>
+
+                <div class="team__card-description">
+                  <p>
+                    10+ years of experience in digital marketing. Expertise in
+                    SEO, PPC, and content strategy
+                  </p>
+                </div>
+              </article>
+            </li>
+
+            <li class="team__item">
+              <article class="card team__card">
+                <div class="team__card-header">
+                  <img src="./assets/team/Picture2.svg" alt="" />
+
+                  <div class="team__card-header-info">
+                    <h4>Jane Doe</h4>
+                    <p>Director of Operations</p>
+                  </div>
+
+                  <a
+                    href="#linkedin"
+                    aria-label="LinkedIn profile of John Smith"
+                    class="team__card-header-icon"
+                  >
+                    <img src="./assets/team/Social icon.svg" alt="" />
+                  </a>
+                </div>
+
+                <div class="team__card-description">
+                  <p>
+                    7+ years of experience in project management and team
+                    leadership. Strong organizational and communication skills
+                  </p>
+                </div>
+              </article>
+            </li>
+
+            <li class="team__item">
+              <article class="card team__card">
+                <div class="team__card-header">
+                  <img src="./assets/team/Picture3.svg" alt="" />
+
+                  <div class="team__card-header-info">
+                    <h4>Michael Brown</h4>
+                    <p>Senior SEO Specialist</p>
+                  </div>
+
+                  <a
+                    href="#linkedin"
+                    aria-label="LinkedIn profile of John Smith"
+                    class="team__card-header-icon"
+                  >
+                    <img src="./assets/team/Social icon.svg" alt="" />
+                  </a>
+                </div>
+
+                <div class="team__card-description">
+                  <p>
+                    5+ years of experience in SEO and content creation.
+                    Proficient in keyword research and on-page optimization
+                  </p>
+                </div>
+              </article>
+            </li>
+
+            <li class="team__item">
+              <article class="card team__card">
+                <div class="team__card-header">
+                  <img src="./assets/team/Picture4.svg" alt="" />
+
+                  <div class="team__card-header-info">
+                    <h4>Emily Johnson</h4>
+                    <p>PPC Manager</p>
+                  </div>
+
+                  <a
+                    href="#linkedin"
+                    aria-label="LinkedIn profile of John Smith"
+                    class="team__card-header-icon"
+                  >
+                    <img src="./assets/team/Social icon.svg" alt="" />
+                  </a>
+                </div>
+
+                <div class="team__card-description">
+                  <p>
+                    3+ years of experience in paid search advertising. Skilled
+                    in campaign management and performance analysis
+                  </p>
+                </div>
+              </article>
+            </li>
+
+            <li class="team__item">
+              <article class="card team__card">
+                <div class="team__card-header">
+                  <img src="./assets/team/Picture5.svg" alt="" />
+
+                  <div class="team__card-header-info">
+                    <h4>Brian Williams</h4>
+                    <p>Social Media Specialist</p>
+                  </div>
+
+                  <a
+                    href="#linkedin"
+                    aria-label="LinkedIn profile of John Smith"
+                    class="team__card-header-icon"
+                  >
+                    <img src="./assets/team/Social icon.svg" alt="" />
+                  </a>
+                </div>
+
+                <div class="team__card-description">
+                  <p>
+                    4+ years of experience in social media marketing. Proficient
+                    in creating and scheduling content, analyzing metrics, and
+                    building engagement
+                  </p>
+                </div>
+              </article>
+            </li>
+
+            <li class="team__item">
+              <article class="card team__card">
+                <div class="team__card-header">
+                  <img src="./assets/team/Picture6.svg" alt="" />
+
+                  <div class="team__card-header-info">
+                    <h4>Sarah Kim</h4>
+                    <p>Content Creator</p>
+                  </div>
+
+                  <a
+                    href="#linkedin"
+                    aria-label="LinkedIn profile of John Smith"
+                    class="team__card-header-icon"
+                  >
+                    <img src="./assets/team/Social icon.svg" alt="" />
+                  </a>
+                </div>
+
+                <div class="team__card-description">
+                  <p>
+                    2+ years of experience in writing and editing Skilled in
+                    creating compelling, SEO-optimized content for various
+                    industries
+                  </p>
+                </div>
+              </article>
+            </li>
+          </ul>
+
+          <div class="team__link">
+            <a class="btn btn--dark" href="#team">See all team</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials" aria-labelledby="testimonials-title">
+        <div class="container">
+          <div class="section-heading">
+            <h2 class="section-heading__title" id="testimonials-title">
+              Testimonials
+            </h2>
+            <p class="section-heading__text">
+              Hear from Our Satisfied Clients: Read Our Testimonials to Learn
+              More about Our Digital Marketing Services
+            </p>
+          </div>
+
+          <div class="testimonial-carousel" data-js="testimonial-carousel">
+            <div
+              class="testimonial-carousel__viewport"
+              data-js="carousel-viewport"
+            >
+              <ul class="testimonial-carousel__track" data-js="carousel-track">
+                <li
+                  class="testimonial-carousel__slide"
+                  data-js="carousel-slide"
+                >
+                  <figure class="testimonial-card">
+                    <blockquote class="testimonial-card__quote">
+                      <p>
+                        We have been working with Positivus for the past year
+                        and have seen a significant increase in website traffic
+                        and leads as a result of their efforts. The team is
+                        professional, responsive, and truly cares about the
+                        success of our business. We highly recommend Positivus
+                        to any company looking to grow their online presence.
+                      </p>
+                    </blockquote>
+
+                    <figcaption class="testimonial-card__author">
+                      <strong>John Smith</strong>
+                      <span>Marketing Director at XYZ Corp</span>
+                    </figcaption>
+                  </figure>
+                </li>
+
+                <li
+                  class="testimonial-carousel__slide"
+                  data-js="carousel-slide"
+                >
+                  <figure class="testimonial-card">
+                    <blockquote class="testimonial-card__quote">
+                      <p>
+                        We have been working with Positivus for the past year
+                        and have seen a significant increase in website traffic
+                        and leads as a result of their efforts. The team is
+                        professional, responsive, and truly cares about the
+                        success of our business. We highly recommend Positivus
+                        to any company looking to grow their online presence.
+                      </p>
+                    </blockquote>
+
+                    <figcaption class="testimonial-card__author">
+                      <strong>John Smith</strong>
+                      <span>Marketing Director at XYZ Corp</span>
+                    </figcaption>
+                  </figure>
+                </li>
+
+                <li
+                  class="testimonial-carousel__slide"
+                  data-js="carousel-slide"
+                >
+                  <figure class="testimonial-card">
+                    <blockquote class="testimonial-card__quote">
+                      <p>
+                        We have been working with Positivus for the past year
+                        and have seen a significant increase in website traffic
+                        and leads as a result of their efforts. The team is
+                        professional, responsive, and truly cares about the
+                        success of our business. We highly recommend Positivus
+                        to any company looking to grow their online presence.
+                      </p>
+                    </blockquote>
+
+                    <figcaption class="testimonial-card__author">
+                      <strong>John Smith</strong>
+                      <span>Marketing Director at XYZ Corp</span>
+                    </figcaption>
+                  </figure>
+                </li>
+
+                <li
+                  class="testimonial-carousel__slide"
+                  data-js="carousel-slide"
+                >
+                  <figure class="testimonial-card">
+                    <blockquote class="testimonial-card__quote">
+                      <p>
+                        We have been working with Positivus for the past year
+                        and have seen a significant increase in website traffic
+                        and leads as a result of their efforts. The team is
+                        professional, responsive, and truly cares about the
+                        success of our business. We highly recommend Positivus
+                        to any company looking to grow their online presence.
+                      </p>
+                    </blockquote>
+
+                    <figcaption class="testimonial-card__author">
+                      <strong>John Smith</strong>
+                      <span>Marketing Director at XYZ Corp</span>
+                    </figcaption>
+                  </figure>
+                </li>
+
+                <li
+                  class="testimonial-carousel__slide"
+                  data-js="carousel-slide"
+                >
+                  <figure class="testimonial-card">
+                    <blockquote class="testimonial-card__quote">
+                      <p>
+                        We have been working with Positivus for the past year
+                        and have seen a significant increase in website traffic
+                        and leads as a result of their efforts. The team is
+                        professional, responsive, and truly cares about the
+                        success of our business. We highly recommend Positivus
+                        to any company looking to grow their online presence.
+                      </p>
+                    </blockquote>
+
+                    <figcaption class="testimonial-card__author">
+                      <strong>John Smith</strong>
+                      <span>Marketing Director at XYZ Corp</span>
+                    </figcaption>
+                  </figure>
+                </li>
+
+                <li
+                  class="testimonial-carousel__slide"
+                  data-js="carousel-slide"
+                >
+                  <figure class="testimonial-card">
+                    <blockquote class="testimonial-card__quote">
+                      <p>
+                        We have been working with Positivus for the past year
+                        and have seen a significant increase in website traffic
+                        and leads as a result of their efforts. The team is
+                        professional, responsive, and truly cares about the
+                        success of our business. We highly recommend Positivus
+                        to any company looking to grow their online presence.
+                      </p>
+                    </blockquote>
+
+                    <figcaption class="testimonial-card__author">
+                      <strong>John Smith</strong>
+                      <span>Marketing Director at XYZ Corp</span>
+                    </figcaption>
+                  </figure>
+                </li>
+              </ul>
+            </div>
+
+            <div
+              class="testimonial-carousel__controls"
+              data-js="carousel-controls"
+            >
+              <button
+                class="testimonial-carousel__button testimonial-carousel__button--prev"
+                type="button"
+                aria-label="Previus testimonial"
+                data-js="carousel-prev"
+              >
+                <svg
+                  xmlns="http://w3.org"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  fill="none"
+                >
+                  <path
+                    d="M20 12H4M4 12L11 5M4 12L11 19"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+
+              <div class="testimonial-carousel__dots">
+                <button
+                  type="button"
+                  aria-label="Go to testimonal 1"
+                  aria-current="true"
+                  data-js="carousel-dot"
+                  class="testimonial-carousel__dot"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="12"
+                    height="12"
+                    viewBox="0 0 12 12"
+                    role="img"
+                    aria-label="Estrella"
+                    class="testimonial-carousel__star"
+                  >
+                    <path
+                      d="     M 1 1     C 3.35 2.45, 5.25 2.45, 11 1     C 9.55 3.35, 9.55 5.25, 11 11     C 8.65 9.55, 6.75 9.55, 1 11     C 2.45 8.65, 2.45 6.75, 1 1     Z   "
+                    />
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  aria-label="Go to testimonal 2"
+                  data-js="carousel-dot"
+                  class="testimonial-carousel__dot"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="12"
+                    height="12"
+                    viewBox="0 0 12 12"
+                    role="img"
+                    aria-label="Estrella"
+                    class="testimonial-carousel__star"
+                  >
+                    <path
+                      d="     M 1 1     C 3.35 2.45, 5.25 2.45, 11 1     C 9.55 3.35, 9.55 5.25, 11 11     C 8.65 9.55, 6.75 9.55, 1 11     C 2.45 8.65, 2.45 6.75, 1 1     Z   "
+                    />
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  aria-label="Go to testimonal 3"
+                  data-js="carousel-dot"
+                  class="testimonial-carousel__dot"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="12"
+                    height="12"
+                    viewBox="0 0 12 12"
+                    role="img"
+                    aria-label="Estrella"
+                    class="testimonial-carousel__star"
+                  >
+                    <path
+                      d="     M 1 1     C 3.35 2.45, 5.25 2.45, 11 1     C 9.55 3.35, 9.55 5.25, 11 11     C 8.65 9.55, 6.75 9.55, 1 11     C 2.45 8.65, 2.45 6.75, 1 1     Z   "
+                    />
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  aria-label="Go to testimonal 4"
+                  data-js="carousel-dot"
+                  class="testimonial-carousel__dot"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="12"
+                    height="12"
+                    viewBox="0 0 12 12"
+                    role="img"
+                    aria-label="Estrella"
+                    class="testimonial-carousel__star"
+                  >
+                    <path
+                      d="     M 1 1     C 3.35 2.45, 5.25 2.45, 11 1     C 9.55 3.35, 9.55 5.25, 11 11     C 8.65 9.55, 6.75 9.55, 1 11     C 2.45 8.65, 2.45 6.75, 1 1     Z   "
+                    />
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  aria-label="Go to testimonal 5"
+                  data-js="carousel-dot"
+                  class="testimonial-carousel__dot"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="12"
+                    height="12"
+                    viewBox="0 0 12 12"
+                    role="img"
+                    aria-label="Estrella"
+                    class="testimonial-carousel__star"
+                  >
+                    <path
+                      d="     M 1 1     C 3.35 2.45, 5.25 2.45, 11 1     C 9.55 3.35, 9.55 5.25, 11 11     C 8.65 9.55, 6.75 9.55, 1 11     C 2.45 8.65, 2.45 6.75, 1 1     Z   "
+                    />
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  aria-label="Go to testimonal 6"
+                  data-js="carousel-dot"
+                  class="testimonial-carousel__dot"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="12"
+                    height="12"
+                    viewBox="0 0 12 12"
+                    role="img"
+                    aria-label="Estrella"
+                    class="testimonial-carousel__star"
+                  >
+                    <path
+                      d="     M 1 1     C 3.35 2.45, 5.25 2.45, 11 1     C 9.55 3.35, 9.55 5.25, 11 11     C 8.65 9.55, 6.75 9.55, 1 11     C 2.45 8.65, 2.45 6.75, 1 1     Z   "
+                    />
+                  </svg>
+                </button>
+              </div>
+
+              <button
+                class="testimonial-carousel__button testimonial-carousel__button--next"
+                type="button"
+                aria-label="Next testimonial"
+                data-js="carousel-next"
+              >
+                <svg
+                  xmlns="http://w3.org"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  fill="none"
+                >
+                  <path
+                    d="M4 12H20M20 12L13 5M20 12L13 19"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="section-heading">
+            <h2 class="section-heading__title" id="contact-title">
+              Contact Us
+            </h2>
+            <p class="section-heading__text">
+              Connect with Us: Let's Discuss Your Digital Marketing Needs
+            </p>
+          </div>
+
+          <div class="contact__container">
+            <form action="#" class="contact__form form" method="post">
+              <fieldset class="form__options">
+                <legend class="visually-hidden form__legend">
+                  Select contact reason
+                </legend>
+
+                <div class="form__radio-group">
+                  <input
+                    type="radio"
+                    name="contactReason"
+                    value="say-hi"
+                    class="form__radio"
+                    checked
+                  />
+                  <label> Say Hi </label>
+                </div>
+
+                <div class="form__radio-group">
+                  <input
+                    type="radio"
+                    name="contactReason"
+                    value="quote"
+                    class="form__radio"
+                  />
+                  <label> Get a Quote </label>
+                </div>
+              </fieldset>
+
+              <div class="form__fields">
+                <label for="name">Name*</label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  placeholder="Name"
+                  required
+                />
+
+                <label for="email">Email*</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="Email"
+                  required
+                />
+
+                <label for="user-message">Message*</label>
+                <textarea
+                  id="user-message"
+                  name="message"
+                  type="text"
+                  placeholder="Message"
+                  required
+                ></textarea>
+              </div>
+
+              <button class="btn btn--dark" type="submit">Send Message</button>
+            </form>
+
+            <img
+              class="contact__illustration"
+              aria-hidden="true"
+              src="./assets/contact/Illustration.svg"
+              alt=""
+            />
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer></footer>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__inner">
+          <div class="footer__logo">
+            <a href=""
+              ><img src="./assets/footer/Positivus Logo.svg" alt="Positivus"
+            /></a>
+          </div>
+
+          <nav class="footer__nav">
+            <ul class="footer__nav-list">
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#about">About us</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#services">Services</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#cases">Use Cases</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#pricing">Pricing</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="footer__contact">
+            <h2 class="footer__contact-title">Contact Us</h2>
+            <p>Email: info@positivus.com</p>
+            <p>Phone: 555-567-8901</p>
+            <p>
+              Address: 1234 Main St <br />
+              Moonstone City, Stardust State 12345
+            </p>
+          </div>
+
+          <form class="footer__form" action="">
+            <label class="visually-hidden" for="footer-email">Email</label>
+            <input
+              id="footer-email"
+              type="email"
+              class="footer__form-input"
+              placeholder="Email"
+              required
+            />
+
+            <button class="btn btn--primary footer__form-button" type="submit">
+              Subscribe to news
+            </button>
+          </form>
+
+          <div class="footer__socials">
+            <a href=""
+              ><img src="./assets/footer/linkedin.svg" alt="LinkedIn"
+            /></a>
+            <a href=""
+              ><img src="./assets/footer/facebook.svg" alt="Facebook"
+            /></a>
+            <a href=""
+              ><img src="./assets/footer/twitter.svg" alt="Twitter"
+            /></a>
+          </div>
+
+          <hr class="footer__divider" />
+
+          <div class="footer__bottom">
+            <p>© 2023 Positivus. All Rights Reserved.</p>
+            <a href="#privacy">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button
+      type="button"
+      class="back-to-top"
+      data-js="back-to-top"
+      data-visible="false"
+      aria-label="Back to top"
+      aria-hidden="true"
+    >
+      <svg
+        class="back-to-top__icon"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <path
+          d="M12 19V5M5 12L12 5L19 12"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
   </body>
 </html>

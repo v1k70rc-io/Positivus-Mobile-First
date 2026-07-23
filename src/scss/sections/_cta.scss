@@ -1,0 +1,70 @@
+@use "../abstracts/" as a;
+
+.cta {
+  padding-block: a.rem(80px);
+
+  &__inner {
+    display: flex;
+
+    position: relative;
+    overflow: visible;
+
+    padding: a.rem(50px) a.rem(50px);
+    background: a.color("light");
+    border-radius: a.rem(45px);
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: a.rem(30px);
+
+    text-align: center;
+  }
+
+  &__media {
+    display: none;
+  }
+
+  &__link {
+    transition:
+      background-color 200ms ease,
+      color 200ms ease,
+      transform 200ms ease;
+
+    &:hover {
+      transform: scale(1.05);
+      background-color: a.color("primary");
+      color: a.color("dark");
+      border-color: a.color("primary");
+    }
+  }
+
+  @include a.respond("lg") {
+    &__inner {
+      justify-content: space-between;
+      padding: a.rem(30px) a.rem(50px);
+    }
+
+    &__media {
+      position: absolute;
+      display: block;
+      right: a.rem(100px);
+
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    &__content {
+      display: flex;
+      flex-basis: 50%;
+      flex-direction: column;
+      align-items: start;
+      text-align: start;
+      gap: a.rem(30px);
+      max-width: a.rem(500px);
+    }
+  }
+}

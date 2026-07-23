@@ -1,0 +1,72 @@
+@use "../abstracts/" as a;
+
+.card {
+  padding: a.rem(40px) a.rem(35px);
+  border-radius: a.rem(45px);
+  border: a.rem(1px) solid a.color("dark");
+  box-shadow: 0 a.rem(5px) 0 a.color("dark");
+}
+
+.team {
+  display: flex;
+
+  &__list {
+    display: grid;
+    gap: a.rem(40px);
+  }
+
+  &__card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    height: a.rem(330px);
+
+    &-header {
+      display: flex;
+      gap: a.rem(10px);
+      align-items: flex-end;
+      justify-content: space-between;
+
+      padding-bottom: a.rem(20px);
+      border-bottom: a.rem(1px) solid a.color("dark");
+
+      &-info {
+        align-content: flex-end;
+      }
+
+      &-icon {
+        align-self: flex-start;
+
+        &::after {
+          content: "";
+          position: absolute;
+          inset: 0;
+          z-index: 1;
+        }
+      }
+    }
+  }
+
+  &__link {
+    display: flex;
+
+    align-items: center;
+    justify-content: end;
+    margin-top: a.rem(40px);
+  }
+
+  @include a.respond("md") {
+    &__list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @include a.respond("lg") {
+    &__list {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}

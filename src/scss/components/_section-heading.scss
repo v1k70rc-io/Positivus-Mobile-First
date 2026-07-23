@@ -1,0 +1,30 @@
+@use "../abstracts/" as a;
+
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  gap: a.rem(30px);
+
+  margin-bottom: a.rem(80px);
+
+  text-align: center;
+
+  @include a.respond("lg") {
+    flex-direction: row;
+    text-align: left;
+    align-items: center;
+  }
+
+  &__title {
+    align-self: center;
+    border-radius: a.rem(7px);
+    background-color: a.color("primary");
+    padding: a.rem(4px) a.rem(7px);
+  }
+
+  &__text {
+    @include a.respond("lg") {
+      max-width: a.rem(600px);
+    }
+  }
+}

@@ -1,0 +1,161 @@
+@use "../abstracts/" as a;
+
+.footer {
+  background-color: a.color("dark");
+
+  &__inner {
+    padding-top: a.rem(50px);
+    color: a.color("white");
+
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+
+    gap: a.rem(37px);
+  }
+
+  &__nav {
+    &-list {
+      display: flex;
+      flex-direction: column;
+      gap: a.rem(20px);
+    }
+
+    &-link {
+      font-size: 16px;
+    }
+  }
+
+  &__contact {
+    display: flex;
+    flex-direction: column;
+    gap: a.rem(10px);
+
+    &-title {
+      font-size: a.rem(18px);
+      align-self: center;
+
+      margin-bottom: a.rem(27px);
+      padding: a.rem(2px);
+
+      border-radius: a.rem(7px);
+      background-color: a.color("primary");
+      color: a.color("dark");
+    }
+  }
+
+  &__form {
+    padding: a.rem(30px) a.rem(30px);
+    background-color: #292a32;
+    border-radius: a.rem(14px);
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: a.rem(22px);
+
+    &-input {
+      width: 100%;
+      padding: a.rem(21px) a.rem(25px);
+      border: a.rem(1px) solid a.color("white");
+      background-color: transparent;
+      border-radius: a.rem(14px);
+      color: a.color("white");
+    }
+  }
+
+  &__socials {
+    display: flex;
+    gap: a.rem(20px);
+    justify-content: center;
+    align-items: center;
+  }
+
+  &__divider {
+    width: 100%;
+    background-color: a.color("white");
+  }
+
+  &__bottom {
+    grid-area: bottom;
+    display: flex;
+    flex-direction: column;
+    gap: a.rem(15px);
+    padding-bottom: a.rem(30px);
+  }
+
+  @include a.respond("md") {
+    &__form {
+      max-width: a.rem(500px);
+    }
+  }
+
+  @include a.respond("lg") {
+    background-color: a.color("white");
+    &__inner {
+      background-color: a.color("dark");
+      padding: a.rem(55px) a.rem(60px);
+      border-radius: a.rem(45px) a.rem(45px) 0 0;
+
+      display: grid;
+      grid-template-areas:
+        "logo nav socials"
+        "contact form form"
+        "divider divider divider"
+        "bottom bottom bottom";
+    }
+
+    &__logo {
+      grid-area: logo;
+    }
+
+    &__nav {
+      grid-area: nav;
+
+      &-list {
+        flex-direction: row;
+      }
+    }
+
+    &__socials {
+      grid-area: socials;
+    }
+
+    &__contact {
+      &-title {
+        align-self: start;
+      }
+
+      grid-area: contact;
+      text-align: left;
+    }
+
+    &__form {
+      grid-area: form;
+      flex-direction: row;
+      max-width: a.rem(640px);
+
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      align-items: center;
+      gap: a.rem(20px);
+      padding: a.rem(58px) a.rem(40px);
+
+      &-input,
+      &-button {
+        height: a.rem(70px);
+      }
+    }
+
+    &__divider {
+      grid-area: divider;
+    }
+
+    &__bottom {
+      grid-area: bottom;
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+}

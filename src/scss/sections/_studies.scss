@@ -1,0 +1,39 @@
+@use "../abstracts/" as a;
+
+.studies {
+  padding-block: a.rem(80px);
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: a.rem(20px);
+    overflow: hidden;
+
+    @include a.respond("lg") {
+      flex-direction: row;
+      gap: a.rem(2px);
+    }
+  }
+
+  &__card {
+    padding: a.rem(42px) a.rem(50px);
+    background-color: a.color("dark");
+    color: a.color("white");
+    border-radius: a.rem(45px);
+    font-weight: 300;
+
+    display: flex;
+    flex-direction: column;
+    gap: a.rem(20px);
+
+    &-link {
+      display: flex;
+      gap: a.rem(10px);
+
+      span {
+        color: a.color("primary");
+        font-size: a.rem(20px);
+      }
+    }
+  }
+}

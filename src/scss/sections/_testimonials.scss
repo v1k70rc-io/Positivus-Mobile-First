@@ -1,0 +1,126 @@
+@use "../abstracts/" as a;
+
+.testimonials {
+  padding-block: a.rem(80px);
+}
+
+.testimonial {
+  &-card {
+    &__quote {
+      position: relative;
+      padding: a.rem(30px);
+      color: a.color("white");
+      background-color: a.color("dark");
+      border: a.rem(1px) solid a.color("primary");
+      border-radius: a.rem(45px);
+
+      &::after {
+        content: "";
+        position: absolute;
+        width: a.rem(24px);
+        aspect-ratio: 1;
+        background-color: a.color("dark");
+        transform: rotate(45deg);
+
+        border-bottom: a.rem(1px) solid a.color("primary");
+        border-right: a.rem(1px) solid a.color("primary");
+
+        left: a.rem(54px);
+        bottom: a.rem(-13px);
+      }
+    }
+
+    &__author {
+      display: flex;
+      flex-direction: column;
+      gap: a.rem(2px);
+
+      margin-top: a.rem(30px);
+      padding-inline-start: a.rem(65px);
+
+      strong {
+        color: a.color("primary");
+      }
+
+      span {
+        color: a.color("white");
+      }
+    }
+  }
+
+  &-carousel {
+    background-color: a.color("dark");
+    border-radius: a.rem(45px);
+    padding-block: a.rem(40px);
+    padding-inline: a.rem(40px);
+
+    &__viewport {
+      overflow: hidden;
+    }
+
+    &__track {
+      display: flex;
+      gap: a.rem(20px);
+
+      transition: transform 300ms ease;
+    }
+
+    &__slide {
+      flex: 0 0 min(100%, a.rem(606px));
+    }
+
+    &__controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      width: min(100%, a.rem(320px));
+      margin-top: a.rem(60px);
+      margin-inline: auto;
+    }
+
+    &__dots {
+      display: flex;
+      align-items: center;
+      gap: a.rem(12px);
+    }
+
+    &__dot {
+      background-color: transparent;
+      border: 0;
+      cursor: pointer;
+      padding: a.rem(6px);
+
+      display: flex;
+      align-items: center;
+
+      &[aria-current="true"] {
+        .testimonial-carousel__star {
+          fill: a.color("primary");
+        }
+      }
+
+      &:hover {
+        .testimonial-carousel__star {
+          fill: a.color("primary");
+        }
+      }
+    }
+
+    &__star {
+      fill: a.color("white");
+      transition: fill 200ms ease;
+    }
+
+    &__button {
+      border: none;
+      background-color: transparent;
+      color: a.color("white");
+
+      &:disabled {
+        cursor: default;
+        opacity: 0.2;
+      }
+    }
+  }
+}

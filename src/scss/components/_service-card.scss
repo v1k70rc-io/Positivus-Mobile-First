@@ -1,0 +1,125 @@
+@use "../abstracts/" as a;
+.service-card {
+  position: relative;
+  display: grid;
+  gap: a.rem(40px);
+  padding: a.rem(40px);
+  border: a.rem(1px) solid a.color("dark");
+  border-radius: a.rem(45px);
+  box-shadow: 0 a.rem(5px) 0 a.color("dark");
+  height: a.rem(460px);
+
+  grid-template-areas:
+    "title"
+    "image"
+    "link";
+
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease;
+
+  &:hover,
+  &:has(:focus-visible) {
+    transform: translateY(-4px);
+    box-shadow: 0 a.rem(9px) 0 a.color("dark");
+  }
+
+  &__title {
+    grid-area: title;
+    justify-self: start;
+    align-self: start;
+
+    span {
+      display: block;
+      width: fit-content;
+      padding: 0 a.rem(7px);
+      border-radius: a.rem(7px);
+    }
+  }
+
+  &__image {
+    grid-area: image;
+    justify-self: center;
+    max-width: a.rem(210px);
+    width: 100%;
+    height: auto;
+
+    @include a.respond("lg") {
+      max-width: a.rem(220px);
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &__link {
+    span {
+      display: none;
+    }
+
+    grid-area: link;
+    display: inline-flex;
+    justify-self: start;
+    align-items: center;
+    align-self: end;
+    gap: a.rem(20px);
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+
+    @include a.respond("md") {
+      span {
+        display: inline-block;
+      }
+    }
+
+    @include a.respond("lg") {
+      span {
+        display: inline-block;
+      }
+    }
+  }
+
+  &--light {
+    background-color: a.color("light");
+    color: a.color("dark");
+
+    .service-card__title span {
+      background-color: a.color("primary");
+    }
+  }
+
+  &--dark {
+    background-color: a.color("dark");
+    color: a.color("dark");
+
+    .service-card__title span {
+      background-color: a.color("white");
+    }
+
+    .service-card__link {
+      color: a.color("white");
+    }
+  }
+
+  &--primary {
+    background-color: a.color("primary");
+    color: a.color("dark");
+
+    .service-card__title span {
+      background-color: a.color("white");
+    }
+  }
+
+  @include a.respond("lg") {
+    grid-template-areas:
+      "title image"
+      "link image";
+    grid-template-columns: repeat(2, 1fr);
+
+    height: a.rem(310px);
+  }
+}

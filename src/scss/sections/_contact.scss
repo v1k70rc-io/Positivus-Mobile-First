@@ -1,0 +1,94 @@
+@use "../abstracts/" as a;
+
+.contact {
+  padding-block: a.rem(80px);
+
+  &__illustration {
+    display: none;
+  }
+
+  @include a.respond("lg") {
+    &__container {
+      position: relative;
+      overflow: hidden;
+
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      padding: a.rem(60px) a.rem(100px);
+      background-color: a.color("light");
+      border-radius: a.rem(45px);
+    }
+
+    &__illustration {
+      position: absolute;
+      display: block;
+
+      top: 50%;
+      transform: translateY(-50%);
+      right: a.rem(-100px);
+    }
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+
+  background-color: a.color("light");
+  border-radius: a.rem(45px);
+  padding: a.rem(40px);
+
+  &__options {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: a.rem(40px);
+
+    border: none;
+    margin-bottom: a.rem(36px);
+
+    label {
+      font-size: a.rem(16px);
+    }
+  }
+
+  &__radio-group {
+    display: flex;
+    align-items: center;
+    gap: a.rem(12px);
+  }
+
+  &__radio {
+    accent-color: a.color("primary");
+    width: a.rem(28px);
+    height: a.rem(28px);
+    cursor: pointer;
+  }
+
+  &__fields {
+    display: flex;
+    flex-direction: column;
+    gap: a.rem(20px);
+    margin-bottom: a.rem(20px);
+
+    input {
+      padding: a.rem(18px) a.rem(20px);
+      border-radius: a.rem(14px);
+      border: a.rem(1px) solid a.color("dark");
+    }
+
+    textarea {
+      padding: a.rem(18px) a.rem(20px);
+      border-radius: a.rem(14px);
+
+      @include a.respond("lg") {
+        padding: a.rem(18px) a.rem(30px);
+        height: a.rem(190px);
+      }
+    }
+  }
+
+  &__legend {
+    border: transparent;
+  }
+}

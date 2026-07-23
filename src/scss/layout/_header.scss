@@ -64,3 +64,45 @@
     }
   }
 }
+
+@include a.respond("lg") {
+  .site-header__nav-item--dropdown {
+    position: relative;
+  }
+
+  .site-header__dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(a.rem(10px));
+
+    border: a.rem(1px) solid a.color("dark");
+    border-radius: a.rem(14px);
+    padding: a.rem(20px);
+    background-color: a.color("white");
+
+    display: flex;
+    flex-direction: column;
+    gap: a.rem(20px);
+
+    transition:
+      opacity 200ms ease,
+      visibility 200ms ease,
+      transform 200ms ease;
+  }
+
+  .site-header__nav-item--dropdown:hover .site-header__dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .site-header__nav-item--dropdown:focus-within .site-header__dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+}
